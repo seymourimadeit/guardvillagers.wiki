@@ -1,1 +1,0 @@
-For other villager related changes this mod offers
