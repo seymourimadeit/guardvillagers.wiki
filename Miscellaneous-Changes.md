@@ -1,1 +1,0 @@
-Changes for other villager-related content are listed in this section
