@@ -1,0 +1,6 @@
+They spawn in villages in groups of six, equipped with either an iron sword or a crossbow. They're prepared to fight any threat to the village (possibly including you!). To make new guards, crouch and right click on a nitwit or unemployed villager with a sword or crossbow.
+
+Guards can 'gossip' with villagers and will trust the player to open their inventory if they have a high enough reputation, have hero of the village, or was converted by the player. Right clicking will open up the guard inventory, allowing you to give them armor, and swap out their weapons! For their offhand slot, you can either give them a shield, or some food. If they have a shield, they will use it to block attacks. Crossbow guards with a shield won't be able to kick enemies if they're blocking. If they have food (or a potion), they will start eating or drinking if they are low on health. Clicking the patrol button will allow you to set patrol points for guards, forcing them to stand still and protect the area currently around them.
+
+If you have hero of the village, they will gain the ability to follow and fight for you when you click the follow button. Eligible players will have the ability to 'call' all guards in a nearby vicinity to follow them upon ringing a bell.
+![TY67xMt](https://github.com/user-attachments/assets/1e0cfcd7-ae7b-4100-af1e-1ebac84697a1)
